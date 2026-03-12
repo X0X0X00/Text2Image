@@ -1,0 +1,2 @@
+model,dataset,n_queries,recall@1,recall@5,recall@10,mrr,top1_acc,top5_acc,avg_latency_ms
+Qwen3-VL-Embedding-2B,labeled,20,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,51.8

@@ -1,0 +1,17 @@
+# Large binary files
+index/
+metadata.db
+metadata.db-shm
+metadata.db-wal
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data
+labeled/

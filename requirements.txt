@@ -1,0 +1,31 @@
+# 图片搜索系统依赖
+
+# 深度学习框架
+torch>=2.0.0
+transformers>=4.30.0
+
+# 图像处理
+Pillow>=9.0.0
+opencv-python>=4.7.0
+
+# CLIP 模型
+# chinese-clip  # 从源码安装
+
+# 向量检索
+faiss-cpu>=1.7.4  # CPU版本，GPU版本用 faiss-gpu
+
+# OCR
+paddlepaddle>=2.5.0
+paddleocr>=2.7.0
+
+# 数据存储
+sqlite3  # 内置
+lmdb>=1.4.0  # 高性能键值存储
+
+# Web API (可选)
+fastapi>=0.100.0
+uvicorn>=0.23.0
+
+# 工具
+tqdm>=4.65.0
+numpy>=1.24.0
